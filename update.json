@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "0.4.6",
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-Manverse-Releases/main/android/sahra-manverse-0.4.6.apk",
-    "notes": "زرار الفصول جوه القارئ تنط منه لأي فصل، وإصلاح زرار الرجوع اللي كان بيفتح القارئ تاني.",
+    "version": "0.4.7",
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-Manverse-Releases/main/android/sahra-manverse-0.4.7.apk",
+    "notes": "أيقونة جديدة للبرنامج",
     "force": false,
-    "code": 13,
+    "code": 14,
     "minCode": 0,
-    "sha256": "924cce96b96213e2eaa6933a69230b45d6301c98b9e73ff50b7ddb71086ac942"
+    "sha256": "d3e576b10623a7f03f1bd697732c3a2490d945af3986a4c9401757a9390fe49c"
   }
 }
